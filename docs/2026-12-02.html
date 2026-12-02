@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana flow digest · 2026-12-02</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b0e13; color: #dfe6f0; font: 15px/1.55 "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+  main { max-width: 1120px; margin: 0 auto; padding: 44px 26px 72px; }
+  h1 { font-size: 26px; letter-spacing: -0.4px; margin: 0 0 6px; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1.4px; color: #7f8ea6; margin: 40px 0 8px; font-weight: 600; }
+  h2 span { text-transform: none; letter-spacing: 0; color: #56637a; font-weight: 400; margin-left: 8px; }
+  p.lead { color: #9aa8bf; margin: 0; max-width: 900px; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .kpis li { border: 1px solid #1d2636; background: #111722; padding: 9px 13px; border-radius: 6px; min-width: 142px; }
+  .kpis b { display: block; font-size: 19px; color: #eef3fa; letter-spacing: -0.3px; }
+  .kpis i { font-style: normal; color: #6f7f96; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 13px; }
+  th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid #161e2b; vertical-align: top; }
+  th { color: #7d8da5; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .name a { color: #cfe1ff; text-decoration: none; border-bottom: 1px dotted #2f4468; }
+  .name a:hover { color: #fff; border-color: #4a6ea8; }
+  .dex { display: block; color: #5d6b81; font-size: 11.5px; }
+  .pos { color: #5fd39a; }
+  .neg { color: #f2799a; }
+  .muted { color: #7d8da5; }
+  .empty { color: #6f7f96; margin: 6px 0 0; }
+  footer { margin-top: 44px; border-top: 1px solid #161e2b; padding-top: 16px; color: #7d8da5; font-size: 12.5px; }
+  footer a { color: #8fa5c6; }
+  code { background: #111722; border: 1px solid #1d2636; border-radius: 4px; padding: 1px 5px; color: #b6c6de; }
+  ul { margin: 6px 0 0; padding-left: 18px; }
+  .two { display: grid; grid-template-columns: 1fr; gap: 26px; }
+  @media (min-width: 1020px) { .two { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Solana flow digest · 2026-12-02</h1>
+  <p class="lead">Where the money went on solana, read from the trade tape of the 24 busiest pools. Net flow is buys minus sells inside each pool's own tape window; net per hour is the same number divided by that window, which is the only way a pool with a three-minute tape can sit next to one with nineteen hours of it.</p>
+  <ul class="kpis">
+    <li><i>pools with a tape</i><b>24</b></li>
+    <li><i>net flow on those tapes</i><b>+$215.0k</b></li>
+    <li><i>tape volume read</i><b>$3.99M</b></li>
+    <li><i>tapes that failed</i><b>0</b></li>
+    <li><i>new pools held</i><b>31/40</b></li>
+  </ul>
+
+  <h2>Money in <span>largest net buys on the tape</span></h2>
+  <table>
+    <thead><tr>
+      <th>Pool</th><th class="num">Net flow</th><th class="num">Net / hour</th><th class="num">Pressure</th>
+      <th class="num">Depth</th><th class="num">24h volume</th><th class="num">Trades</th>
+      <th class="num">Tape window</th><th class="num">24h price</th>
+    </tr></thead>
+    <tbody><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy">USDT / USDC</a><span class="dex">pancakeswap-v3-solana</span></td>
+      <td class="num pos">+$92.9k</td>
+      <td class="num pos">+$4.8k</td>
+      <td class="num">24%</td>
+      <td class="num">$2.20M</td>
+      <td class="num">$15.96M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">19.5 h</td>
+      <td class="num muted">+0.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv">SOL / USDC</a><span class="dex">raydium-clmm</span></td>
+      <td class="num pos">+$59.1k</td>
+      <td class="num pos">+$450.4k</td>
+      <td class="num">64%</td>
+      <td class="num">$5.56M</td>
+      <td class="num">$14.95M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">8 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE">SOL / USDC</a><span class="dex">orca</span></td>
+      <td class="num pos">+$49.3k</td>
+      <td class="num pos">+$478.4k</td>
+      <td class="num">16%</td>
+      <td class="num">$18.96M</td>
+      <td class="num">$71.58M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">6 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt">ANT / USDC</a><span class="dex">meteora</span></td>
+      <td class="num pos">+$8.9k</td>
+      <td class="num pos">+$142.3k</td>
+      <td class="num">7.4%</td>
+      <td class="num">$448.7k</td>
+      <td class="num">$14.59M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">4 min</td>
+      <td class="num muted">+1.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/DYqXu1MYbLcjTNwusQsTgPHvyYScAS6HmiREz6ZdxyFR">Mon / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$31.2k</td>
+      <td class="num">0.8%</td>
+      <td class="num">under $1</td>
+      <td class="num">$14.44M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+910.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/6LmTscJBfNjDM1hLZdqGfHghYYS3UVak2kW84DwYQaFT">HOOD / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$28.4k</td>
+      <td class="num">0.6%</td>
+      <td class="num">under $1</td>
+      <td class="num">$28.00M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+3705.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/3CGQWR2cUvSir2Arkg19kdYVEFE9RubnxaYFR25CjPG2">BUFFETT / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.1k</td>
+      <td class="num pos">+$5.0k</td>
+      <td class="num">0.6%</td>
+      <td class="num">under $1</td>
+      <td class="num">$34.15M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">13 min</td>
+      <td class="num muted">-99.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/HwcKsd6Rs5JQMw6GrLSY9eEntgBuUnsWARjpfpr8oqUW">Grok AI / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$864</td>
+      <td class="num pos">+$18.0k</td>
+      <td class="num">0.8%</td>
+      <td class="num">$159.3k</td>
+      <td class="num">$18.11M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">-100.0%</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Money out <span>largest net sells on the tape</span></h2>
+  <table>
+    <thead><tr>
+      <th>Pool</th><th class="num">Net flow</th><th class="num">Net / hour</th><th class="num">Pressure</th>
+      <th class="num">Depth</th><th class="num">24h volume</th><th class="num">Trades</th>
+      <th class="num">Tape window</th><th class="num">24h price</th>
+    </tr></thead>
+    <tbody><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/4BNcyScKvRVPxdCirahpSBmH77vqycryfZPuzEbRKYTh">KAI / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$682</td>
+      <td class="num neg">-$27.9k</td>
+      <td class="num">-0.5%</td>
+      <td class="num">under $1</td>
+      <td class="num">$18.59M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">2 min</td>
+      <td class="num muted">+151.9%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/22Tw76mDWpUJmqwwE4quvC8pN5TGKeoUPYvL8QjEpvek">MQX / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$510</td>
+      <td class="num neg">-$25.2k</td>
+      <td class="num">-0.3%</td>
+      <td class="num">under $1</td>
+      <td class="num">$21.90M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">1 min</td>
+      <td class="num muted">+350.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/ENvF2RK31HV6VdwSrRrKMdMrzXRwY8CMsRXzJ1ScWb4g">CYBERCAB / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$473</td>
+      <td class="num neg">-$21.8k</td>
+      <td class="num">-0.3%</td>
+      <td class="num">under $1</td>
+      <td class="num">$17.40M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">1 min</td>
+      <td class="num muted">+137.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/6sPC6JwTjfU9mD2K7bVYHxruao5gtP7ELk7yDFjNJur3">CYBERCAB / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$450</td>
+      <td class="num neg">-$16.4k</td>
+      <td class="num">-0.3%</td>
+      <td class="num">under $1</td>
+      <td class="num">$23.68M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">2 min</td>
+      <td class="num muted">+108.9%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/7ubHeKYycMAPennvz9HQwjrNxzcQr8Khz3SxHdih5G1X">BUFFET / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$399</td>
+      <td class="num neg">-$195</td>
+      <td class="num">-0.3%</td>
+      <td class="num">$89.2k</td>
+      <td class="num">$17.77M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">2.0 h</td>
+      <td class="num muted">-99.9%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Ba8B14eNW482BsY61zQfRjWB76UkB5nE5NruW7BNjcqk">Amazon / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$391</td>
+      <td class="num neg">-$9.4k</td>
+      <td class="num">-0.2%</td>
+      <td class="num">under $1</td>
+      <td class="num">$18.31M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+156.9%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/2ZLxfkZ1Ut44GAf3CbanShC7bsg1f7gqAaYFvMXcAYrW">Obvious / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$269</td>
+      <td class="num neg">-$6.2k</td>
+      <td class="num">-0.1%</td>
+      <td class="num">under $1</td>
+      <td class="num">$21.97M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+92.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/9Xw1JyeQaacoeWp9BcTf3oCXC8kuEotY8PWciCd89HaV">TED / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$243</td>
+      <td class="num neg">-$5.3k</td>
+      <td class="num">-0.2%</td>
+      <td class="num">under $1</td>
+      <td class="num">$16.83M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+98.2%</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Fastest flow <span>net flow per hour, whichever direction</span></h2>
+  <table>
+    <thead><tr>
+      <th>Pool</th><th class="num">Net flow</th><th class="num">Net / hour</th><th class="num">Pressure</th>
+      <th class="num">Depth</th><th class="num">24h volume</th><th class="num">Trades</th>
+      <th class="num">Tape window</th><th class="num">24h price</th>
+    </tr></thead>
+    <tbody><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE">SOL / USDC</a><span class="dex">orca</span></td>
+      <td class="num pos">+$49.3k</td>
+      <td class="num pos">+$478.4k</td>
+      <td class="num">16%</td>
+      <td class="num">$18.96M</td>
+      <td class="num">$71.58M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">6 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv">SOL / USDC</a><span class="dex">raydium-clmm</span></td>
+      <td class="num pos">+$59.1k</td>
+      <td class="num pos">+$450.4k</td>
+      <td class="num">64%</td>
+      <td class="num">$5.56M</td>
+      <td class="num">$14.95M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">8 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt">ANT / USDC</a><span class="dex">meteora</span></td>
+      <td class="num pos">+$8.9k</td>
+      <td class="num pos">+$142.3k</td>
+      <td class="num">7.4%</td>
+      <td class="num">$448.7k</td>
+      <td class="num">$14.59M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">4 min</td>
+      <td class="num muted">+1.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/DYqXu1MYbLcjTNwusQsTgPHvyYScAS6HmiREz6ZdxyFR">Mon / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$31.2k</td>
+      <td class="num">0.8%</td>
+      <td class="num">under $1</td>
+      <td class="num">$14.44M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+910.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/6LmTscJBfNjDM1hLZdqGfHghYYS3UVak2kW84DwYQaFT">HOOD / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$28.4k</td>
+      <td class="num">0.6%</td>
+      <td class="num">under $1</td>
+      <td class="num">$28.00M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+3705.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/4BNcyScKvRVPxdCirahpSBmH77vqycryfZPuzEbRKYTh">KAI / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num neg">-$682</td>
+      <td class="num neg">-$27.9k</td>
+      <td class="num">-0.5%</td>
+      <td class="num">under $1</td>
+      <td class="num">$18.59M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">2 min</td>
+      <td class="num muted">+151.9%</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Pressure <span>net flow over gross tape volume</span></h2>
+  <table>
+    <thead><tr>
+      <th>Pool</th><th class="num">Net flow</th><th class="num">Net / hour</th><th class="num">Pressure</th>
+      <th class="num">Depth</th><th class="num">24h volume</th><th class="num">Trades</th>
+      <th class="num">Tape window</th><th class="num">24h price</th>
+    </tr></thead>
+    <tbody><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv">SOL / USDC</a><span class="dex">raydium-clmm</span></td>
+      <td class="num pos">+$59.1k</td>
+      <td class="num pos">+$450.4k</td>
+      <td class="num">64%</td>
+      <td class="num">$5.56M</td>
+      <td class="num">$14.95M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">8 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy">USDT / USDC</a><span class="dex">pancakeswap-v3-solana</span></td>
+      <td class="num pos">+$92.9k</td>
+      <td class="num pos">+$4.8k</td>
+      <td class="num">24%</td>
+      <td class="num">$2.20M</td>
+      <td class="num">$15.96M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">19.5 h</td>
+      <td class="num muted">+0.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE">SOL / USDC</a><span class="dex">orca</span></td>
+      <td class="num pos">+$49.3k</td>
+      <td class="num pos">+$478.4k</td>
+      <td class="num">16%</td>
+      <td class="num">$18.96M</td>
+      <td class="num">$71.58M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">6 min</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt">ANT / USDC</a><span class="dex">meteora</span></td>
+      <td class="num pos">+$8.9k</td>
+      <td class="num pos">+$142.3k</td>
+      <td class="num">7.4%</td>
+      <td class="num">$448.7k</td>
+      <td class="num">$14.59M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">4 min</td>
+      <td class="num muted">+1.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/HwcKsd6Rs5JQMw6GrLSY9eEntgBuUnsWARjpfpr8oqUW">Grok AI / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$864</td>
+      <td class="num pos">+$18.0k</td>
+      <td class="num">0.8%</td>
+      <td class="num">$159.3k</td>
+      <td class="num">$18.11M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">-100.0%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/DYqXu1MYbLcjTNwusQsTgPHvyYScAS6HmiREz6ZdxyFR">Mon / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$31.2k</td>
+      <td class="num">0.8%</td>
+      <td class="num">under $1</td>
+      <td class="num">$14.44M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+910.1%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/3CGQWR2cUvSir2Arkg19kdYVEFE9RubnxaYFR25CjPG2">BUFFETT / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.1k</td>
+      <td class="num pos">+$5.0k</td>
+      <td class="num">0.6%</td>
+      <td class="num">under $1</td>
+      <td class="num">$34.15M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">13 min</td>
+      <td class="num muted">-99.5%</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/6LmTscJBfNjDM1hLZdqGfHghYYS3UVak2kW84DwYQaFT">HOOD / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num pos">+$28.4k</td>
+      <td class="num">0.6%</td>
+      <td class="num">under $1</td>
+      <td class="num">$28.00M</td>
+      <td class="num muted">300</td>
+      <td class="num muted">3 min</td>
+      <td class="num muted">+3705.2%</td>
+    </tr></tbody>
+  </table>
+
+  <div class="two">
+    <div>
+      <h2>By venue <span>where the tape actually ran</span></h2>
+      <table>
+    <thead><tr><th>Venue</th><th class="num">Pools</th><th class="num">Tape volume</th><th class="num">Share</th><th class="num">Net flow</th><th class="num">Pressure</th><th class="num">Trades</th></tr></thead>
+    <tbody><tr>
+      <td class="name">pumpswap</td>
+      <td class="num">20</td>
+      <td class="num">$3.09M</td>
+      <td class="num">77%</td>
+      <td class="num pos">+$4.8k</td>
+      <td class="num">0.2%</td>
+      <td class="num muted">6000</td>
+    </tr><tr>
+      <td class="name">pancakeswap-v3-solana</td>
+      <td class="num">1</td>
+      <td class="num">$385.5k</td>
+      <td class="num">9.7%</td>
+      <td class="num pos">+$92.9k</td>
+      <td class="num">24%</td>
+      <td class="num muted">300</td>
+    </tr><tr>
+      <td class="name">orca</td>
+      <td class="num">1</td>
+      <td class="num">$301.8k</td>
+      <td class="num">7.6%</td>
+      <td class="num pos">+$49.3k</td>
+      <td class="num">16%</td>
+      <td class="num muted">300</td>
+    </tr><tr>
+      <td class="name">meteora</td>
+      <td class="num">1</td>
+      <td class="num">$120.0k</td>
+      <td class="num">3.0%</td>
+      <td class="num pos">+$8.9k</td>
+      <td class="num">7.4%</td>
+      <td class="num muted">300</td>
+    </tr><tr>
+      <td class="name">raydium-clmm</td>
+      <td class="num">1</td>
+      <td class="num">$92.5k</td>
+      <td class="num">2.3%</td>
+      <td class="num pos">+$59.1k</td>
+      <td class="num">64%</td>
+      <td class="num muted">300</td>
+    </tr></tbody>
+  </table>
+    </div>
+    <div>
+      <h2>By token <span>summed across that token's pools</span></h2>
+      <table>
+    <thead><tr><th>Token</th><th class="num">Net flow, all pools</th><th class="num">Deepest pool</th><th class="num">24h volume</th><th class="num">24h price</th></tr></thead>
+    <tbody><tr>
+      <td class="name">SOL / USDC<span class="dex">2 pools</span></td>
+      <td class="num pos">+$108.4k</td>
+      <td class="num">$18.96M</td>
+      <td class="num">$86.53M</td>
+      <td class="num muted">-2.2%</td>
+    </tr><tr>
+      <td class="name">USDT / USDC<span class="dex">1 pools</span></td>
+      <td class="num pos">+$92.9k</td>
+      <td class="num">$2.20M</td>
+      <td class="num">$15.96M</td>
+      <td class="num muted">+0.1%</td>
+    </tr><tr>
+      <td class="name">ANT / USDC<span class="dex">1 pools</span></td>
+      <td class="num pos">+$8.9k</td>
+      <td class="num">$448.7k</td>
+      <td class="num">$14.59M</td>
+      <td class="num muted">+1.5%</td>
+    </tr><tr>
+      <td class="name">Mon / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num">$0</td>
+      <td class="num">$14.44M</td>
+      <td class="num muted">+910.1%</td>
+    </tr><tr>
+      <td class="name">HOOD / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$1.3k</td>
+      <td class="num">$0</td>
+      <td class="num">$28.00M</td>
+      <td class="num muted">+3705.2%</td>
+    </tr><tr>
+      <td class="name">BUFFETT / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$1.1k</td>
+      <td class="num">$0</td>
+      <td class="num">$34.15M</td>
+      <td class="num muted">-99.5%</td>
+    </tr><tr>
+      <td class="name">Grok AI / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$864</td>
+      <td class="num">$159.3k</td>
+      <td class="num">$18.11M</td>
+      <td class="num muted">-100.0%</td>
+    </tr><tr>
+      <td class="name">BUFFETTINU / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$788</td>
+      <td class="num">$219.7k</td>
+      <td class="num">$18.53M</td>
+      <td class="num muted">+497.3%</td>
+    </tr><tr>
+      <td class="name">Flaset / SOL<span class="dex">1 pools</span></td>
+      <td class="num pos">+$773</td>
+      <td class="num">$0</td>
+      <td class="num">$14.92M</td>
+      <td class="num muted">+167.7%</td>
+    </tr><tr>
+      <td class="name">KAI / SOL<span class="dex">1 pools</span></td>
+      <td class="num neg">-$682</td>
+      <td class="num">$0</td>
+      <td class="num">$18.59M</td>
+      <td class="num muted">+151.9%</td>
+    </tr></tbody>
+  </table>
+    </div>
+  </div>
+
+  <h2>New pools <span>created in the last 24 hours; held means depth is still at least a tenth of first-day volume</span></h2>
+  <table>
+    <thead><tr><th>Pool</th><th class="num">Age</th><th class="num">Depth now</th><th class="num">24h volume</th><th class="num">Depth vs volume</th><th class="num">Buys / sells</th></tr></thead>
+    <tbody><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/2hVmiafMgBmVqRoqnH4CH7H148S51MK4f2cFDjfkJYyd">PFP / PUMP</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$5.3k</td>
+      <td class="num">$14.6k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">173 / 99</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/7BNsr6QzrAVHMZ2YhqdfdKWqR42a4DsHStY1TnLJKL4p">G / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$6.4k</td>
+      <td class="num">$10.4k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">336 / 251</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/CH9NNUB5RRwx52r2xBwvDtiE9Kd935dUuTdfuHkbq8pX">G / SOL</a><span class="dex">meteora-damm-v2</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$14.5k</td>
+      <td class="num">$5.0k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">78 / 25</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Gkf9SPggirorayNqFB8TGQQTpDoJSjYfkAE7sZceCT7J">Memecoin / SOL</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$2.9k</td>
+      <td class="num">$4.3k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">55 / 42</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/FhzPQ27nBTqVXJuvGX35W8YNYhG8cknGfxoLzuBBPhUq">Wallet / SOL</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$1.7k</td>
+      <td class="num">$2.0k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">20 / 16</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/CGJioUhFfWtJQHaA8NpFoAD3Zw6LA983qw18wvRt1BQk">AICOIN / SOL</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$10.2k</td>
+      <td class="num">$1.9k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">125 / 81</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/7UnaSwy7vqLsJzPTqA25bHXe8uDnhL9eHnNb3eh9BzbK">Ballsack / SOL</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$1.7k</td>
+      <td class="num">$1.8k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">22 / 16</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/HFeg3RZRkSMgaEfuSL2CwFAh9fSdSLNTauPbCoEJnX1Z">Bingcat / SOL</a><span class="dex">pump-fun</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$1.7k</td>
+      <td class="num">$1.6k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">23 / 19</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/GYFAHUAkiNun6ccpcsUvTPD1VzmmoQ7sBH25US93xtBt">Brainlet / SOL</a><span class="dex">raydium-launchlab</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$14.5k</td>
+      <td class="num">$1.4k</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">12 / 10</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/Dr86eYzLnxYsf16pmhEZhXFHtwczNPjRrJb31ggDQ4Kp">fomo / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$11.6k</td>
+      <td class="num">$963</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">379 / 283</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/BkfUis9WenefnaT9kkVRHnjMj1cQDsskATug9XDYH4h9">FEDHAM / SOL</a><span class="dex">pumpswap</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">under $1</td>
+      <td class="num">$872</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">19 / 2</td>
+    </tr><tr>
+      <td class="name"><a href="https://www.geckoterminal.com/solana/pools/F7U7oVGAdSmzm5J7HNqDjvFxywb7Nd1Hn7erqo2BgqJe">G / SOL</a><span class="dex">meteora-dbc</span></td>
+      <td class="num">0.0 h</td>
+      <td class="num">$27.5k</td>
+      <td class="num">$813</td>
+      <td class="num muted">no data</td>
+      <td class="num muted">11 / 4</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Depth change <span>against the previous archive file</span></h2>
+  <table>
+    <thead><tr><th>Pool</th><th class="num">Depth then</th><th class="num">Depth now</th><th class="num">Change</th><th class="num">Change %</th></tr></thead>
+    <tbody><tr>
+      <td class="name">SOL / USDC</td>
+      <td class="num">$18.97M</td>
+      <td class="num">$18.96M</td>
+      <td class="num neg">-$4.0k</td>
+      <td class="num muted">0.0%</td>
+    </tr><tr>
+      <td class="name">BUFFETTINU / SOL</td>
+      <td class="num">$216.3k</td>
+      <td class="num">$219.7k</td>
+      <td class="num pos">+$3.4k</td>
+      <td class="num muted">+1.6%</td>
+    </tr><tr>
+      <td class="name">SOL / USDC</td>
+      <td class="num">$5.56M</td>
+      <td class="num">$5.56M</td>
+      <td class="num pos">+$3.2k</td>
+      <td class="num muted">+0.1%</td>
+    </tr><tr>
+      <td class="name">USDT / USDC</td>
+      <td class="num">$2.20M</td>
+      <td class="num">$2.20M</td>
+      <td class="num neg">-$1.3k</td>
+      <td class="num muted">-0.1%</td>
+    </tr><tr>
+      <td class="name">ANT / USDC</td>
+      <td class="num">$448.5k</td>
+      <td class="num">$448.7k</td>
+      <td class="num pos">+$167</td>
+      <td class="num muted">0.0%</td>
+    </tr><tr>
+      <td class="name">BUFFETT / SOL</td>
+      <td class="num">$0</td>
+      <td class="num">$0</td>
+      <td class="num pos">+$0</td>
+      <td class="num muted">0.0%</td>
+    </tr></tbody>
+  </table>
+
+  <h2>What this page cannot see</h2>
+  <ul>
+    <li>trades older than the 300 most recent on each pool, so a slow pool's window can be hours and a busy one's seconds</li>
+    <li>market makers and aggregator routing that never show a distinct wallet</li>
+    <li>pool depth held outside the AMM, including CEX inventory and OTC desks</li>
+    <li>pools outside the top 24 by 24h volume, and every pool the index does not carry</li>
+  </ul>
+
+  <h2>Failed reads</h2>
+  <p class="empty">none</p>
+
+  <footer>
+    Source: https://api.geckoterminal.com/api/v2/networks/solana/pools?page=1..2&amp;sort=h24_volume_usd_desc and https://api.geckoterminal.com/api/v2/networks/solana/pools/{pool}/trades. Data by GeckoTerminal, used under their attribution terms.
+    Generated 2026-12-02T16:01:17.539Z · schema <code>solflow-digest/v1</code>.
+    Baseline 2026-12-02T15:56:07.532Z over 23 pools.
+    <br>Archive: <a href="2026-12-02.html">2026-12-02</a>
+    <br>Code: <a href="https://github.com/Jonesc2321601/solflow-digest">github.com/Jonesc2321601/solflow-digest</a> · <a href="demo.mp4">35 second walkthrough</a> · <a href="digest.json">the same numbers as JSON</a>
+  </footer>
+</main>
+</body>
+</html>

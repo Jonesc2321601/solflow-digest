@@ -1,0 +1,126 @@
+{
+  "finishedAt": "2026-12-02T16:01:17.539Z",
+  "network": "solana",
+  "pools": [
+    {
+      "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "name": "SOL / USDC",
+      "reserveUsd": 18961636.3521
+    },
+    {
+      "pool": "3CGQWR2cUvSir2Arkg19kdYVEFE9RubnxaYFR25CjPG2",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 0.000002537721063
+    },
+    {
+      "pool": "GUWkEzDVFeKz8ksSxEJ2AWoKSPAwsJYaVf5vy9JTwEHa",
+      "name": "EMBER / SOL",
+      "reserveUsd": 0.000002206581053
+    },
+    {
+      "pool": "6LmTscJBfNjDM1hLZdqGfHghYYS3UVak2kW84DwYQaFT",
+      "name": "HOOD / SOL",
+      "reserveUsd": 0.00000241641950695529
+    },
+    {
+      "pool": "6sPC6JwTjfU9mD2K7bVYHxruao5gtP7ELk7yDFjNJur3",
+      "name": "CYBERCAB / SOL",
+      "reserveUsd": 0.000281868048339342
+    },
+    {
+      "pool": "3anXQyGqiknD6FjtDfbFxcgm36eKfcAcjM4n9yP9wMkn",
+      "name": "Jellykit / SOL",
+      "reserveUsd": 9.463162158e-7
+    },
+    {
+      "pool": "2ZLxfkZ1Ut44GAf3CbanShC7bsg1f7gqAaYFvMXcAYrW",
+      "name": "Obvious / SOL",
+      "reserveUsd": 9.408429901e-7
+    },
+    {
+      "pool": "22Tw76mDWpUJmqwwE4quvC8pN5TGKeoUPYvL8QjEpvek",
+      "name": "MQX / SOL",
+      "reserveUsd": 0.000001393474867
+    },
+    {
+      "pool": "4BNcyScKvRVPxdCirahpSBmH77vqycryfZPuzEbRKYTh",
+      "name": "KAI / SOL",
+      "reserveUsd": 8.43577202e-7
+    },
+    {
+      "pool": "DwaWKLeBFpeg1mARudytp4DoZo2xzrKXnU5J89pBkhbj",
+      "name": "BUFFETTINU / SOL",
+      "reserveUsd": 219685.0418
+    },
+    {
+      "pool": "Ba8B14eNW482BsY61zQfRjWB76UkB5nE5NruW7BNjcqk",
+      "name": "Amazon / SOL",
+      "reserveUsd": 8.400649714e-7
+    },
+    {
+      "pool": "HwcKsd6Rs5JQMw6GrLSY9eEntgBuUnsWARjpfpr8oqUW",
+      "name": "Grok AI / SOL",
+      "reserveUsd": 159305.4223
+    },
+    {
+      "pool": "7ubHeKYycMAPennvz9HQwjrNxzcQr8Khz3SxHdih5G1X",
+      "name": "BUFFET / SOL",
+      "reserveUsd": 89222.1013
+    },
+    {
+      "pool": "ENvF2RK31HV6VdwSrRrKMdMrzXRwY8CMsRXzJ1ScWb4g",
+      "name": "CYBERCAB / SOL",
+      "reserveUsd": 8.443769719e-7
+    },
+    {
+      "pool": "9Xw1JyeQaacoeWp9BcTf3oCXC8kuEotY8PWciCd89HaV",
+      "name": "TED / SOL",
+      "reserveUsd": 8.586090863e-7
+    },
+    {
+      "pool": "7dhYvRaj6fBS2upzmEhpdq49oguiwmsZ4pfnmvTUNsmB",
+      "name": "BUFFETTCOI / SOL",
+      "reserveUsd": 0.00000145953168923447
+    },
+    {
+      "pool": "4sC7TFsmHodm4sfFFBcKXKbL1K2V5pav52zAiokufnQy",
+      "name": "USDT / USDC",
+      "reserveUsd": 2200098.7372
+    },
+    {
+      "pool": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "name": "SOL / USDC",
+      "reserveUsd": 5564245.6534
+    },
+    {
+      "pool": "B6XCTBi1vDQuLqosbGe33oB9tpeojgKEiBqZjGYqo27C",
+      "name": "Flaset / SOL",
+      "reserveUsd": 8.14441801662005e-7
+    },
+    {
+      "pool": "GfMVfGG7LrjHsN7x65LHhEYRxASAtMctsnTUWL3M4CH5",
+      "name": "巴菲特 / SOL",
+      "reserveUsd": 5.661015192e-7
+    },
+    {
+      "pool": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+      "name": "ANT / USDC",
+      "reserveUsd": 448665.6509
+    },
+    {
+      "pool": "DYqXu1MYbLcjTNwusQsTgPHvyYScAS6HmiREz6ZdxyFR",
+      "name": "Mon / SOL",
+      "reserveUsd": 0.000001520732268
+    },
+    {
+      "pool": "GA3YYVJBcSHtJsvVcDJGj52M24bhfsZP5pk5bBmDdMpK",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 8.297678379e-7
+    },
+    {
+      "pool": "3N3ajTap3t2tAa8p6Yf4ZzQsD1jKzA4ei2X7c7U3UBwi",
+      "name": "BUFFETT / SOL",
+      "reserveUsd": 0.000285134609181475
+    }
+  ]
+}

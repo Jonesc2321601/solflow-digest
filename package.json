@@ -1,0 +1,14 @@
+﻿{
+  "name": "solflow-digest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A daily read of where Solana money moved: net flow, pressure, new-pool survival and depth change, from the GeckoTerminal trade tape",
+  "type": "module",
+  "bin": { "solflow-digest": "./src/cli.js" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/run.js"
+  },
+  "engines": { "node": ">=22.18" },
+  "license": "MIT"
+}
